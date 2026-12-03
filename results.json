@@ -1,0 +1,173 @@
+{
+  "assumptions": {
+    "job": {
+      "cameras": 12,
+      "frames": 5,
+      "mb_per_frame": 0.35,
+      "gflop_per_frame": 45,
+      "verdict_kb": 4
+    },
+    "human_review_s": 25.0
+  },
+  "per_check": {
+    "stadium": "Emirates (London)",
+    "job_mb": 21.0,
+    "job_tflop": 2.7,
+    "tiers": [
+      {
+        "tier": "Camera (on-device)",
+        "propagation": 0.0,
+        "transfer": 0.0,
+        "queueing": 0.0,
+        "compute": 112.5,
+        "total": 112.5,
+        "p50_ms": 112.5,
+        "p99_ms": 112.5
+      },
+      {
+        "tier": "Stadium edge",
+        "propagation": 0.2,
+        "transfer": 16.8,
+        "queueing": 11.2,
+        "compute": 45.0,
+        "total": 73.3,
+        "p50_ms": 62.0,
+        "p99_ms": 226.8
+      },
+      {
+        "tier": "Metro edge (telco)",
+        "propagation": 0.7,
+        "transfer": 168.0,
+        "queueing": 15.0,
+        "compute": 22.5,
+        "total": 206.3,
+        "p50_ms": 191.8,
+        "p99_ms": 326.3
+      },
+      {
+        "tier": "Nearest cloud (London)",
+        "propagation": 1.3,
+        "transfer": 168.0,
+        "queueing": 21.0,
+        "compute": 9.0,
+        "total": 199.3,
+        "p50_ms": 189.0,
+        "p99_ms": 305.2
+      },
+      {
+        "tier": "Central cloud (Frankfurt)",
+        "propagation": 11.6,
+        "transfer": 168.0,
+        "queueing": 51.0,
+        "compute": 9.0,
+        "total": 239.6,
+        "p50_ms": 222.2,
+        "p99_ms": 455.9
+      }
+    ]
+  },
+  "stadiums": [
+    {
+      "stadium": "Emirates (London)",
+      "nearest_region": "London",
+      "km": 5,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 305.2,
+      "central_cloud_p99_ms": 455.9
+    },
+    {
+      "stadium": "Bernab\u00e9u (Madrid)",
+      "nearest_region": "Madrid",
+      "km": 4,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 305.2,
+      "central_cloud_p99_ms": 470.2
+    },
+    {
+      "stadium": "Allianz Arena (Munich)",
+      "nearest_region": "Frankfurt",
+      "km": 300,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 310.3,
+      "central_cloud_p99_ms": 450.2
+    },
+    {
+      "stadium": "San Siro (Milan)",
+      "nearest_region": "Milan",
+      "km": 6,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 305.2,
+      "central_cloud_p99_ms": 453.9
+    },
+    {
+      "stadium": "Parc des Princes (Paris)",
+      "nearest_region": "Paris",
+      "km": 7,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 305.2,
+      "central_cloud_p99_ms": 453.2
+    },
+    {
+      "stadium": "Anfield (Liverpool)",
+      "nearest_region": "Dublin",
+      "km": 219,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 308.8,
+      "central_cloud_p99_ms": 460.3
+    },
+    {
+      "stadium": "Aviva (Dublin)",
+      "nearest_region": "Dublin",
+      "km": 3,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 305.1,
+      "central_cloud_p99_ms": 464.2
+    },
+    {
+      "stadium": "Signal Iduna Park (Dortmund)",
+      "nearest_region": "Frankfurt",
+      "km": 176,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 307.9,
+      "central_cloud_p99_ms": 448.0
+    },
+    {
+      "stadium": "Johan Cruijff ArenA (Amsterdam)",
+      "nearest_region": "Frankfurt",
+      "km": 357,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 311.3,
+      "central_cloud_p99_ms": 451.1
+    },
+    {
+      "stadium": "Est\u00e1dio da Luz (Lisbon)",
+      "nearest_region": "Madrid",
+      "km": 505,
+      "edge_p99_ms": 226.8,
+      "nearest_cloud_p99_ms": 314.0,
+      "central_cloud_p99_ms": 478.8
+    }
+  ],
+  "offload": {
+    "camera_ms": 112.5,
+    "edge_ms": 73.258,
+    "breakeven_mbps_cloud_vs_camera": 2068.9438020332227,
+    "breakeven_mbps_cloud_vs_edge": 4003.2096685067895
+  },
+  "stream": {
+    "cameras": 12,
+    "fps": 50,
+    "pose_tflops_sustained": 27.0,
+    "uplink_needed_mbps": {
+      "Compressed broadcast (20 Mbps/camera)": 240,
+      "Mezzanine contribution (150 Mbps/camera)": 1800,
+      "Uncompressed 1080p50 (~2,500 Mbps/camera)": 30000
+    }
+  },
+  "partition": {
+    "checks": 18,
+    "during_outage": 3,
+    "cp_worst_s": 490.0,
+    "ap_worst_s": 25.0
+  }
+}
