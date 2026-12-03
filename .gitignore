@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.venv/
+cache/
+logs/
+*.sqlite
+data/*.json
+data/*.csv.gz
